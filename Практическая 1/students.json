@@ -1,0 +1,54 @@
+[
+    {
+        "student_id": 1,
+        "last_name": "Коломыцев",
+        "first_name": "Дмитрий",
+        "middle_name": "Олегович",
+        "dob": "2004-05-15",
+        "address": "ул. Ленина 1",
+        "phone": "89001112233",
+        "faculty": "ИВТ",
+        "course": 2,
+        "group": "ИВТ-21",
+        "gpa": 4.6
+    },
+    {
+        "student_id": 2,
+        "last_name": "Эрдниев",
+        "first_name": "Максим",
+        "middle_name": "Очирович",
+        "dob": "2005-11-20",
+        "address": "ул. Мира 5",
+        "phone": "89004445566",
+        "faculty": "ИВТ",
+        "course": 1,
+        "group": "ИВТ-22",
+        "gpa": 3.8
+    },
+    {
+        "student_id": 3,
+        "last_name": "Абдрахманов",
+        "first_name": "Радик",
+        "middle_name": "Фаилович",
+        "dob": "2003-02-10",
+        "address": "пр. Мира 10",
+        "phone": "89007778899",
+        "faculty": "Экономика",
+        "course": 3,
+        "group": "ЭК-19",
+        "gpa": 4.2
+    },
+    {
+        "student_id": 4,
+        "last_name": "Тюренков",
+        "first_name": "Руслан",
+        "middle_name": "Владимирович",
+        "dob": "2006-08-30",
+        "address": "ул. Садовая 2",
+        "phone": "89001234567",
+        "faculty": "ИВТ",
+        "course": 1,
+        "group": "ИВТ-22",
+        "gpa": 2.9
+    }
+]
